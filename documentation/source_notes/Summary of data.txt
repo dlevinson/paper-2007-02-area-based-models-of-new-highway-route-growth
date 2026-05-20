@@ -1,0 +1,69 @@
+The transportation system evolution in Twin Cities Metro-Area
+Summary of data
+The study is based on the historical construction log of three types of highways - Interstate, US Highway, and Minnesota Trunk Highway – in seven counties, which are Anoka, Carver, Dakota, Hennepin, Ramsey, Scott, and Washington. 
+
+From the historical construction log we get to know that all the interstates were initialized between 1959 and 1973 with only one exception, that is I-394 in Hennepin county (Control Section: 2789) which was initialized in 1983. After 1983, there was no new constructed interstate. 
+Note: Construction activities in interstates in the past two decades were mainly ‘finalizing work’, which followed the original planning schemes.
+
+As to US Highway and Minnesota Trunk Highway, we have the following findings:
+For the control sections that was initialized before 1950, most of them were one-lane per direction roads at the earliest years, while for the control sections that was initialized after 1960, most started as three-lane per direction roads. Therefore, it is reasonable to predict that the new constructed highways should be three-lane per direction.
+Totally 93 control sections were initialized as one-lane per direction roads, of which 30 completely changed to three-lane per direction roads, 16 partly changed to three-lane per direction roads, and 47 remains to be one-lane per direction roads. 
+Totally 16 control sections were initialized as three-lane per direction roads.
+In the current phase, the number of control sections, the number of one-lane per direction control sections, and the percentage of one-lane per direction control sections of each county are summarized as follows: 
+US Highway and Minnesota Trunk Highway
+ County
+Hennepin
+Ramsey
+Anoka
+Dakota
+Scott
+Washington
+Carver
+Total
+# of control sections
+23
+13
+10
+24
+11
+17
+11
+109
+# of one-lane per direction control sections
+3
+3
+3
+12
+6
+11
+9
+47
+Percentage of one-lane per direction control sections
+0.13
+0.23
+0.30
+0.50
+0.55
+0.65
+0.82
+0.43
+
+From the table above we can see that Hennepin and Ramsey have the lowest one-lane rate. That is because these two counties contain the cities of Minneapolis and St. Paul respectively and have higher traffic volume. While in Carver, which is far from downtown, more than 80% highways are one-lane per direction. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

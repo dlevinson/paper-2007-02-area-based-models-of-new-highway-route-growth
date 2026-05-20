@@ -1,0 +1,9 @@
+source_path,status,reason
+/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Markov_database/cut_by_gridlayer,not_copied,Raw ArcGIS cut layers are source/intermediate material; model-ready gridded workbooks were staged instead because the full tree hydrated slowly and is not needed to use the published model tables.
+/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Markov_database/gridlayer,not_copied,Raw lattice/Grid ArcInfo layer; documented as source path rather than copied after hydration/copy stalled.
+/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Roads,not_copied,Raw historical road GIS layers and scans by year; paper-derived/model-ready workbooks staged instead.
+/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Landuse,not_copied,"Raw map scans/Photoshop/TIFF production files; source public/institutional map products, not necessary archive payload for model-ready tables."
+/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Landuse_GIS,not_copied,Raw land-use GIS layers; source path retained for provenance.
+/Users/dlev2617/Documents/Data/~Nexus_Data/NSF Career Network Growth/Network Growth CDs/Network Growth CDs/Census_GIS,not_copied,Raw census GIS layers; source path retained for provenance.
+/Users/dlev2617/Documents/Students/WeiChen/Thesis and Papers,filtered,"Student manuscripts, thesis files, drafts, and presentations excluded; only the small highway evolution workbook was staged as source data context."
+/Users/dlev2617/Documents/Papers/~05-Published/ASCE - Urban Planning and Development/ASCEUPD-AreaBasedModelofNetworkGrowth,filtered,"Manuscript drafts, correspondence, forms, and conference versions excluded; final/published paper reference retained."
