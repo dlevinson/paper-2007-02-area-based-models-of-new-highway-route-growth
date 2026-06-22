@@ -1,5 +1,9 @@
 # Area Based Models Of New Highway Route Growth
 
+## Contribution
+
+This paper develops area-based statistical models for predicting where new highway routes will be added. Using Twin Cities land use, population, and network history from 1958 to 1990, it shows that development patterns and population density significantly shape the probability of new divided and secondary highway construction.
+
 ## Bibliographic Information
 
 - Row ID: `paper-2007-02`
